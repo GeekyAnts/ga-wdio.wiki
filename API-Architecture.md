@@ -28,18 +28,23 @@ Based on API Object Model, meaning it is based on API by API test execution & th
 
 - **src/api.js:**
 
-	- The API needs two details to execute the tests
+	- The API needs two details to execute the tests, and those are domains & apis.
 
 		- **domains**
+
 			- Domains object is actually a key-value paired, where we require default index & you can add more indexes into the same object
+
 			```javascript
 			api.domains = {
 				default: "https://geekyants.com/", // DEFAULT index is REQUIRED!
 				download: "https://dl.geekyants.com/" // OPTIONAL indexes...
 			};
 			```
+
 		- **apis**
+
 			- Requires an array of API container modules that would be tested, and the sequence of apis given would be the sequence of their execution.
+
 			```javascript
 			api.apis = [
 				require("path/to/containers/api"),
@@ -48,6 +53,8 @@ Based on API Object Model, meaning it is based on API by API test execution & th
 			```
 	
 - **src/containers/your-api-name.js:**
+
+	- 
 
 
 
