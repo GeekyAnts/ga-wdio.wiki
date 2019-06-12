@@ -1,4 +1,4 @@
 - [Home](https://github.com/GeekyAnts/ga-wdio/wiki)
 - [Features](https://github.com/GeekyAnts/ga-wdio/wiki/Features)
 - [Installation](https://github.com/GeekyAnts/ga-wdio/wiki/Installation)
-- Usage
+- [Usage](https://github.com/GeekyAnts/ga-wdio/wiki/Usage)
