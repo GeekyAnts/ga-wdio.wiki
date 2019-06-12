@@ -20,9 +20,3 @@ An automation CLI tool that creates the project and runs things like geckodriver
 	- [Boilerplate Design](#boilerplate-design)
 	- [Folder Structure](#folder-structure)
 	- [Getting to know more about the folders / files](#getting-to-know-more-about-the-folders--files)
-
-## Installation:
-
-```sh
-npm install -g ga-wdio
-```
