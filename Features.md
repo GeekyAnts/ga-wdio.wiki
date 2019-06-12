@@ -1,3 +1,5 @@
+## For Web
+
 - Creates a boilerplate for testing framework Webdriver I/O.
 - Adds configuration for;
 	- browser-stack, browser-stack local, and local 
