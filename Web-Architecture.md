@@ -20,8 +20,8 @@
 │   ├── tests
 │   ├── vendor
 │   └── xpaths
-├── storage
-│   └── session_<Session-Number>
+└── storage
+    └── session_<Session-Number>
 ```
 
 # Getting to know more about the folders / files:
