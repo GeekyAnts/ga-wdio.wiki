@@ -19,7 +19,7 @@
   │   		└── single.js (sample)
   ├── libraries
   │   └── store.js
-  └── libraries
+  └── api.js
 ```
 
 # Getting to know more about the folders / files:
