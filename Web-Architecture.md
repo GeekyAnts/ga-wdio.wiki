@@ -1,12 +1,10 @@
-## Web Architecture:
-
-### Boiler Plate Design:
+# Boiler Plate Design:
 
 - The design contains `/conf/` which contains  configuration files for running the tests accroding to usage i.e. in cloud or local browsers.
 - `/src/` folder is the main folder where the project's source files are located, which contains subfolders.
 - `/storage/` folder  contains video, screenshots and log files which are generated according to sessionId(storage folder is generated only after a test has been runned).
 
-### Folder Structure:
+# Folder Structure:
 
 ```sh
 ├── conf
@@ -26,7 +24,7 @@
 │   └── session_<Session-Number>
 ```
 
-### Getting to know more about the folders / files:
+# Getting to know more about the folders / files:
 
 Based on Page Object Model, meaning it is based on page by page test execution & therefore we have divided things into sub-folders for easy test management.
 
