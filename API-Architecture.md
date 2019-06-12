@@ -10,16 +10,16 @@
 
 ```sh
 └── src
-		├── constants
-		│   └── index.js
-		├── containers
-		│   └── employee (sample)
-		│   		├── index.js (sample)
-		│   		├── list.js (sample)
-		│   		└── single.js (sample)
-		├── libraries
-		│   └── store.js
-		└── libraries
+	├── constants
+	│   └── index.js
+	├── containers
+	│   └── employee (sample)
+	│   		├── index.js (sample)
+	│   		├── list.js (sample)
+	│   		└── single.js (sample)
+	├── libraries
+	│   └── store.js
+	└── libraries
 ```
 
 # Getting to know more about the folders / files:
