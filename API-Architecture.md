@@ -54,8 +54,16 @@ Based on API Object Model, meaning it is based on API by API test execution & th
 	
 - **src/containers/your-api-name.js:**
 
-	- 
-
-
-
-	
+| Index | Is Required | Comment |
+| --- | --- | --- |
+| name | No | Name of your API, just for the reporting purpose |
+| domain | No | Domain for your API, incase you don't provide this index we will use the default domain given in api.domains |
+| uri | Yes | URI for the API request |
+| method | Yes | The HTTP protocol method for the API |
+| query | No | Can be used only with the GET/HEAD method request |
+| body | No | Can be used only with the POST/PUT/PATCH method request |
+| timeout | No | Max API request timeout |
+| headers | No | Request headers that would override our default request headers |
+| expected | No | To check the response with the expected set of rules |
+| expected.headers | No | To check the response's headers & their value |
+| expected.body | No | To check the response's body indexes |
