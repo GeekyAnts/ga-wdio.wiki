@@ -1,5 +1,3 @@
-# GA WDIO:
-
 An automation CLI tool that creates the project and runs things like geckodriver / chromedriver internally for various stacks, browsers & modes.
 
 ## Table of Content:
