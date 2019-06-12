@@ -16,4 +16,4 @@
 - Adds the request class internally while running.
 - No extra configuration or packages required to run the basic version.
 - Easy to write API containers with list of [indexes](https://github.com/GeekyAnts/ga-wdio/wiki/API-Architecture#srccontainersyour-api-namejs).
-- Creates an awesome CLI report for you with details like status code & message, and show list of expected headers/body those were not found in the API response.
+- Creates an awesome CLI report for you with details like status code & message, and shows list of expected headers/body those were not found in the API response.
