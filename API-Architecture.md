@@ -32,6 +32,6 @@ Based on API Object Model, meaning it is based on API by API test execution & th
 		- **domains**
 		- **apis**
 	
-- **src/containers/<some-api>.js:**
+- **src/containers/your-api-name.js:**
 
 	
