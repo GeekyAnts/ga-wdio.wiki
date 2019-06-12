@@ -26,33 +26,33 @@
 
 Based on API Object Model, meaning it is based on API by API test execution & therefore we have divided things into sub-folders for easy test management.
 
-- **src/api.js:**
+## **src/api.js:**
 
-	- The API needs two details to execute the tests, and those are domains & apis.
+- The API needs two details to execute the tests, and those are domains & apis.
 
-		- **domains**
+	- **domains**
 
-			- Domains object is actually a key-value paired, where we require default index & you can add more indexes into the same object
+		- Domains object is actually a key-value paired, where we require default index & you can add more indexes into the same object
 
-			```javascript
-			api.domains = {
-				default: "https://geekyants.com/", // DEFAULT index is REQUIRED!
-				download: "https://dl.geekyants.com/" // OPTIONAL indexes...
-			};
-			```
+		```javascript
+		api.domains = {
+			default: "https://geekyants.com/", // DEFAULT index is REQUIRED!
+			download: "https://dl.geekyants.com/" // OPTIONAL indexes...
+		};
+		```
 
-		- **apis**
+	- **apis**
 
-			- Requires an array of API container modules that would be tested, and the sequence of apis given would be the sequence of their execution.
+		- Requires an array of API container modules that would be tested, and the sequence of apis given would be the sequence of their execution.
 
-			```javascript
-			api.apis = [
-				require("path/to/containers/api"),
-				require("path/to/containers/api")
-			];
-			```
+		```javascript
+		api.apis = [
+			require("path/to/containers/api"),
+			require("path/to/containers/api")
+		];
+		```
 	
-- **src/containers/your-api-name.js:**
+## **src/containers/your-api-name.js:**
 
 | Index | Is Required | Comment |
 | --- | --- | --- |
