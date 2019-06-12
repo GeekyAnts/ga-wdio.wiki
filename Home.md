@@ -6,16 +6,16 @@ An automation CLI tool that creates the project and runs things like geckodriver
 
 - [Features](https://github.com/GeekyAnts/ga-wdio/wiki/Features)
 
-- [Installation](#https://github.com/GeekyAnts/ga-wdio/wiki/Installation)
+- [Installation](https://github.com/GeekyAnts/ga-wdio/wiki/Installation)
 
-- [Usage](#https://github.com/GeekyAnts/ga-wdio/wiki/Usage)
+- [Usage](https://github.com/GeekyAnts/ga-wdio/wiki/Usage)
 
-	- [Creator Command](#https://github.com/GeekyAnts/ga-wdio/wiki/Usage#creator-command)
-	- [Runner Command](#https://github.com/GeekyAnts/ga-wdio/wiki/Usage#runner-command)
-		- [Web](#https://github.com/GeekyAnts/ga-wdio/wiki/Usage#web)
-		- [API](#https://github.com/GeekyAnts/ga-wdio/wiki/Usage#api)
+	- [Creator Command](https://github.com/GeekyAnts/ga-wdio/wiki/Usage#creator-command)
+	- [Runner Command](https://github.com/GeekyAnts/ga-wdio/wiki/Usage#runner-command)
+		- [Web](https://github.com/GeekyAnts/ga-wdio/wiki/Usage#web)
+		- [API](https://github.com/GeekyAnts/ga-wdio/wiki/Usage#api)
 
-- [Web Architecture](#https://github.com/GeekyAnts/ga-wdio/wiki/Web-Architecture)
+- [Web Architecture](https://github.com/GeekyAnts/ga-wdio/wiki/Web-Architecture)
 
 	- [Boilerplate Design](#boilerplate-design)
 	- [Folder Structure](#folder-structure)
