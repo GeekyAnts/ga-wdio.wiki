@@ -4,18 +4,18 @@ An automation CLI tool that creates the project and runs things like geckodriver
 
 ## Table of Content:
 
-- [Features](#features)
+- [Features](https://github.com/GeekyAnts/ga-wdio/wiki/Features)
 
-- [Installation](#installation)
+- [Installation](#https://github.com/GeekyAnts/ga-wdio/wiki/Installation)
 
-- [Usage](#usage)
+- [Usage](#https://github.com/GeekyAnts/ga-wdio/wiki/Usage)
 
 	- [Creator Command](#creator-command)
 	- [Runner Command](#runner-command)
 		- [Web](#web)
 		- [API](#api)
 
-- [Architecture](#architecture)
+- [Web Architecture](#https://github.com/GeekyAnts/ga-wdio/wiki/Web-Architecture)
 
 	- [Boilerplate Design](#boilerplate-design)
 	- [Folder Structure](#folder-structure)
