@@ -1,2 +1,3 @@
 - [Home](https://github.com/GeekyAnts/ga-wdio/wiki)
+- Features
 - Usage
