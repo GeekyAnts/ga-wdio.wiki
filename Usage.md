@@ -13,13 +13,13 @@ ga-wdio create --help
 #  ga-wdio create
 ```
 
-# Runner Command:
+# Run Command:
 
 ## For Web:
 
 ```sh
-ga-wdio runner:web --help
-# Usage: runner [options]
+ga-wdio run:web --help
+# Usage: run [options]
 
 # Runs the testing scripts with the options / stacks specified
 
@@ -30,16 +30,16 @@ ga-wdio runner:web --help
 #  -h, --help                                                 output usage information
 
 # Examples:
-#  ga-wdio runner . 							# Imp Note: This command will set all the default values
-#  ga-wdio runner --stack=local --browser=chrome --mode=headless
-#  ga-wdio runner --stack=browser-stack --browser=firefox
+#  ga-wdio run . 							# Imp Note: This command will set all the default values
+#  ga-wdio run --stack=local --browser=chrome --mode=headless
+#  ga-wdio run --stack=browser-stack --browser=firefox
 ```
 
 ## For API:
 
 ```sh
-ga-wdio runner:api --help
-# Usage: runner:api [options]
+ga-wdio run:api --help
+# Usage: run:api [options]
 
 # [For API] Runs the testing scripts with the options specified
 
@@ -47,5 +47,5 @@ ga-wdio runner:api --help
 #   -h, --help  output usage information
 
 # Examples:
-#   ga-wdio runner:api
+#   ga-wdio run:api
 ```
