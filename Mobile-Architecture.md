@@ -15,14 +15,14 @@
 ```sh
 ├── conf
 ├── src
-│		├── common
-│ 	├── helpers
-│ 	├── test
-│ 	└── xpath
-│				├── android
-│				├── ios
-│				├── web
-│				└── index.js
+│   ├── common
+│   ├── helpers
+│   ├── test
+│   └── xpath
+│      ├── android
+│      ├── ios
+│      ├── web
+│      └── index.js
 ├── store
 └── .env
 ```
