@@ -14,6 +14,8 @@ An automation CLI tool that creates the project and runs things like geckodriver
 		- [API](https://github.com/GeekyAnts/ga-wdio/wiki/Usage#for-api)
 		- [iOS Mobile](https://github.com/GeekyAnts/ga-wdio/wiki/Usage#for-ios-mobile)
 		- [Android Mobile](https://github.com/GeekyAnts/ga-wdio/wiki/Usage#for-android-mobile)
+	- [Check Command](https://github.com/GeekyAnts/ga-wdio/wiki/Usage#check-command)
+	- [Upload Command](https://github.com/GeekyAnts/ga-wdio/wiki/Usage#upload-command)
 - [Architecture for Web](https://github.com/GeekyAnts/ga-wdio/wiki/Web-Architecture)
 	- [Boilerplate Design](https://github.com/GeekyAnts/ga-wdio/wiki/Web-Architecture#boilerplate-design)
 	- [Folder Structure](https://github.com/GeekyAnts/ga-wdio/wiki/Web-Architecture#folder-structure)

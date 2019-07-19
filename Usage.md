@@ -90,3 +90,35 @@ ga-wdio run:ios --help
 #   ga-wdio run:android --browser=true
 #   ga-wdio run:android --stack=browser-stack
 ```
+
+# Check Command:
+
+```sh
+ga-wdio check:appium --help
+# Usage: check:appium [options]
+
+# [For Mobile] Checks the necessary & optional dependencies for appium
+
+# Options:
+#   -h, --help  output usage information
+```
+
+# Upload Command:
+
+```sh
+ga-wdio upload:app --help
+# Usage: upload:app [options]
+# Returns: app_url, custom_id & shareable_id
+
+# Uploads IPA or APK file to browser stack & returns the app url with custom ID
+
+# Options:
+#   -f, --file </path/to/file>  runs your tests on the local system or browser-stack
+#   -u, --username <username>   browser-stack username
+#   -p, --password <password>   browser-stack password
+#   -c, --customId <MyApp>      your custom ID for the app
+#   -h, --help                  output usage information
+
+# Examples:
+#   ga-wdio upload:app --file=/path/to/file --username=faizahmed --password=somethingsecret --customId=MyApp
+```
