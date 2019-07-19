@@ -61,9 +61,6 @@ ga-wdio run:ios --help
 # Options:
 #  -b, --browser <true>                               enables the mobile's browser testing (default: "false")
 #  -s, --stack <browser-stack>                        runs your tests on environments like browser-stack or local simulator (default: "local")
-#  -u, --udid <XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX>  simulator's Device ID
-#  -n, --deviceName <iPhone Xr>                       simulator's Device Name
-#  -p, --platformVersion <12.2>                       simulator's Platform Version
 #  -h, --help                                         output usage information
 
 # Examples:
