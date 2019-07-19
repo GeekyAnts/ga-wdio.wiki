@@ -49,3 +49,44 @@ ga-wdio run:api --help
 # Examples:
 #   ga-wdio run:api
 ```
+
+## For iOS Mobile:
+
+```sh
+ga-wdio run:ios --help
+# Usage: run:ios [options]
+
+# [For Mobile] Runs the testing scripts on iOS platform
+
+# Options:
+#  -b, --browser <true>                               enables the mobile's browser testing (default: "false")
+#  -s, --stack <browser-stack>                        runs your tests on environments like browser-stack or local simulator (default: "local")
+#  -u, --udid <XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX>  simulator's Device ID
+#  -n, --deviceName <iPhone Xr>                       simulator's Device Name
+#  -p, --platformVersion <12.2>                       simulator's Platform Version
+#  -h, --help                                         output usage information
+
+# Examples:
+#   ga-wdio run:ios # Imp Note: This command will set all the default values
+#   ga-wdio run:ios --browser=true
+#   ga-wdio run:ios --stack=browser-stack
+```
+
+## For Android Mobile:
+
+```sh
+# ga-wdio run:android --help
+# Usage: run:android [options]
+
+# [For Mobile] Runs the testing scripts on Android platform
+
+# Options:
+#   -b, --browser <true>         enables the mobile's browser testing (default: "false")
+#   -s, --stack <browser-stack>  runs your tests on environments like browser-stack or local simulator (default: "local")
+#   -h, --help                   output usage information
+
+# Examples:
+#   ga-wdio run:android # Imp Note: This command will set all the default values
+#   ga-wdio run:android --browser=true
+#   ga-wdio run:android --stack=browser-stack
+```

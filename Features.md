@@ -17,3 +17,12 @@
 - No extra configuration or packages required to run the basic version.
 - Easy to write API containers with list of [indexes](https://github.com/GeekyAnts/ga-wdio/wiki/API-Architecture#srccontainersyour-api-namejs).
 - Creates an awesome CLI report for you with details like status code & message, and shows list of expected headers/body those were not found in the API response.
+
+## For Mobile
+
+- Creates the boilerplate for testing framework.
+- Uses Appium & WDIO under the hood.
+- Supports browser-stack app automate.
+- Provides command to check necessary & optional dependencies for appium.
+- And can upload your IPA or SDK app using CLI.
+- Shows the test result onto your terminal if running for local stack.
