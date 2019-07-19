@@ -24,5 +24,5 @@
 - Uses Appium & WDIO under the hood.
 - Supports browser-stack app automate.
 - Provides command to check necessary & optional dependencies for appium.
-- And can upload your IPA or SDK app using CLI.
+- And can upload your IPA or SDK app using CLI onto the browser-stack cloud.
 - Shows the test result onto your terminal if running for local stack.
