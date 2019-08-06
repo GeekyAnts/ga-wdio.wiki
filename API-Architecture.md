@@ -67,3 +67,4 @@ Based on API Object Model, meaning it is based on API by API test execution & th
 | expected | No | To check the response with the expected set of rules |
 | expected.headers | No | To check the response's headers & their value |
 | expected.body | No | To check the response's body indexes |
+| expected.store | No | To store something from the response's body into the store that you can use in other API |

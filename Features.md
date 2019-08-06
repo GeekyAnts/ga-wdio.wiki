@@ -15,6 +15,7 @@
 - Creates a boilerplate for testing framework we use internally.
 - Adds the request class internally while running.
 - No extra configuration or packages required to run the basic version.
+- Store logic available, using this feature now you can capture authorization token from LogIn into the store & access the same into headers / body wherever require.
 - Easy to write API containers with list of [indexes](https://github.com/GeekyAnts/ga-wdio/wiki/API-Architecture#srccontainersyour-api-namejs).
 - Creates an awesome CLI report for you with details like status code & message, and shows list of expected headers/body those were not found in the API response.
 
