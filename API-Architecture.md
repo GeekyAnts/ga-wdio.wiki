@@ -51,6 +51,35 @@ Based on API Object Model, meaning it is based on API by API test execution & th
 			require("path/to/containers/api")
 		];
 		```
+
+	- **store**
+
+		```javascript
+		// How it works?
+		
+		// Step #1: Create a Store (Object returning file) if not exists
+
+		// Step #2: Register store into the api.js file
+		api.store = {
+			token: undefined // undefined is just a default value!
+		};
+
+		// Step #3: Capture the variable (for eg. token) from response's body
+		expected.store = {
+			token: "body.data.jwtToken"
+		};
+
+		// Step #4: How to use the store variable now?
+		//
+		// I am using the token in the headers of index API below & to access
+		// that token you have to use special syntax ie. [<index-name>].
+		// Note: token is same as given in the Step #2 while registering the API app.
+		index.headers = {
+			"Content-Type": "application/json",
+			"Authorization":  "Bearer [token]"
+		};
+
+		```
 	
 ## **src/containers/your-api-name.js:**
 
