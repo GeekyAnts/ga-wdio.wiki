@@ -24,3 +24,4 @@ An automation CLI tool that creates the project and runs things like geckodriver
 	- [Boilerplate Design](https://github.com/GeekyAnts/ga-wdio/wiki/API-Architecture#boilerplate-design)
 	- [Folder Structure](https://github.com/GeekyAnts/ga-wdio/wiki/API-Architecture#folder-structure)
 	- [Getting to know more about the folders / files](https://github.com/GeekyAnts/ga-wdio/wiki/API-Architecture#getting-to-know-more-about-the-folders--files)
+- [Environment setup for mobile](https://github.com/GeekyAnts/ga-wdio/wiki/Mobile-Environment-Setup)
