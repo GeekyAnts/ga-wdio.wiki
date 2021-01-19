@@ -4,4 +4,5 @@
 4. [Usage](https://github.com/GeekyAnts/ga-wdio/wiki/Usage)
 5. [Architecture for Web](https://github.com/GeekyAnts/ga-wdio/wiki/Web-Architecture)
 6. [Architecture for API](https://github.com/GeekyAnts/ga-wdio/wiki/API-Architecture)
-7. [Environment Setup for Mobile](https://github.com/GeekyAnts/ga-wdio/wiki/Mobile-Environment-Setup)
+7. [Architecture for Mobile](https://github.com/GeekyAnts/ga-wdio/wiki/Mobile-Architecture)
+8. [Environment Setup for Mobile](https://github.com/GeekyAnts/ga-wdio/wiki/Mobile-Environment-Setup)
